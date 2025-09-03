@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>JSON Data Management</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <h3 style="font-style: italic; text-align: center">JSON Data Management</h3>
+    <div class="add-search-container">
+      <input
+        type="search"
+        id="search"
+        placeholder="Search by Name or Email..."
+      />
+      <form id="dataForm">
+        <input type="number" id="id" placeholder="ID" required />
+        <input type="text" id="name" placeholder="Name" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <button type="submit" id="submitBtn">Add More Data</button>
+      </form>
+    </div>
+    <table id="dataTable">
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Name</th>
+          <th>Email</th>
+          <th>Actions</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+
+    <script src="index.js"></script>
+  </body>
+</html>
